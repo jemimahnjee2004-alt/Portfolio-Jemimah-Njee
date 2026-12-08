@@ -192,7 +192,7 @@ tools: 'Adobe Illustrator, Adobe Photoshop'
     tools:'Corel draw',
     process:'In the creative process, pairing a bold central banner, script accents, and a clear typographic hierarchy highlights the event purpose, date, and theme while leaving clean space for personalized guest details.   '
  },
-  {id:'motion2', cats:['motion'], title:'Press release', type:'Motion and Animation', c:['#C7F36B','#20211E'], vid:'videos/press release.mp4',
+  {id:'motion2', cats:['motion'], title:'Press release', type:'Motion and Animation', c:['#C7F36B','#20211E'], vid:'Videos/press release.mp4',
     desc:
 [
 'A motion graphics press release video for CHAWAKIRO at Rongo University, announcing an upcoming book launch and highlighting its purpose, key activities, and expected attendees.'
@@ -231,7 +231,7 @@ tools: 'Figma'
     tools:'Adobe Photoshop',
     process:'In the creative process, pairing a bold geometric monogram, clear sans-serif typography, and boxed contact icons creates an organized, scannable layout that balances brand identity with immediate readability.'
   },
-  {id:'motion1', cats:['motion'], title:'motion bora', type:'Motion and Animation', c:['#20211E','#C7F36B'], vid:'videos/motion bora.mp4', 
+  {id:'motion1', cats:['motion'], title:'motion bora', type:'Motion and Animation', c:['#20211E','#C7F36B'], vid:'Videos/motion bora.mp4', 
     desc:[
       'A 20-second promotional motion graphics piece for Boraeats that introduces healthy meal options with Ksh pricing, an in-screen ordering callout, doorstep delivery route motion, and the brand tagline "Nourishment for your soul".'
     ],
