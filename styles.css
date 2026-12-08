@@ -132,6 +132,9 @@ img.ph{padding:0;object-fit:cover;width:100%}
 
 video.ph{display:block;padding:0;width:100%;background:#000;object-fit:contain;aspect-ratio:16/9}
 .story{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.proj img.ph{display:block;width:auto;max-width:100%;height:auto;max-height:90vh;aspect-ratio:auto;object-fit:contain;margin:0 auto}
+.card img.ph{object-fit:contain;background:#000000}
+.slide img.ph{object-fit:contain;background:var(--stone)}
 .sb{border:1px solid rgba(245,243,236,.2);border-radius:20px;padding:26px;transition:border-color .25s,transform .25s}.sb:hover{border-color:var(--lime);transform:translateY(-3px)}
 .sb span{font-size:12px;letter-spacing:.16em;color:var(--lime);font-weight:700}
 .sb h4{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;margin:8px 0 10px}.sb p{color:var(--stone);font-size:16px}.sb.empty p{color:var(--grey);font-style:italic}
