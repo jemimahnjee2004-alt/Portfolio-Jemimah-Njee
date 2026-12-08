@@ -192,7 +192,7 @@ tools: 'Adobe Illustrator, Adobe Photoshop'
     tools:'Corel draw',
     process:'In the creative process, pairing a bold central banner, script accents, and a clear typographic hierarchy highlights the event purpose, date, and theme while leaving clean space for personalized guest details.   '
  },
-  {id:'motion2', cats:['motion'], title:'Press release', type:'Motion and Animation', c:['#C7F36B','#20211E'], vid:'Videos/Press release.mp4',
+  {id:'motion2', cats:['motion'], title:'Press release', type:'Motion and Animation', c:['#C7F36B','#20211E'], vid:'Videos/Press Release.mp4',
     desc:
 [
 'A motion graphics press release video for CHAWAKIRO at Rongo University, announcing an upcoming book launch and highlighting its purpose, key activities, and expected attendees.'
